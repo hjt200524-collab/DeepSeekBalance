@@ -1,4 +1,4 @@
-# DeepSeek 余额 (DeepSeek Balance)
+# DeepSeek余额显示
 
 一个 Android 小应用：打开即可查看 DeepSeek 开放平台账户余额，支持桌面小组件，并有鲸鱼娘立绘。
 
@@ -35,6 +35,15 @@
 1. 在本仓库 **Releases** 页面下载最新 APK（或 `release/DeepSeekBalance-v1.0-beta.apk`）。
 2. 传到手机，点击安装；首次安装需允许「安装未知来源应用」。
 3. 打开 App，填入 API Key（可在 [platform.deepseek.com/api_keys](https://platform.deepseek.com/api_keys) 创建），点「保存并查询」。
+
+## 🧩 桌面小物件
+
+本软件自带**桌面小物件（小组件）**，可添加到手机桌面直接显示余额：
+
+1. 先在 App 里保存好 API Key。
+2. 回到手机桌面，长按空白处 → 选择「小物件 / 小组件 / 小部件」（不同品牌手机叫法不同）。
+3. 找到本应用的小物件「DeepSeek 余额」，长按拖动到桌面即可。
+4. 小物件上显示余额，点右上角**刷新按钮**可手动刷新，约每 **30 分钟**自动更新一次；点击小物件可回到 App。
 
 ## 🎨 鲸鱼娘图标
 
